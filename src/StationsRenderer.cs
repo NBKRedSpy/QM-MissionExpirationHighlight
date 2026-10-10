@@ -36,7 +36,18 @@ namespace MissionExpirationHighlight
                 eta = window._spaceTime.Time.AddHours(travelHoursBetweenPoints);
             }
 
+            
             HashSet<string> subscriptions = new HashSet<string>(window._factions.SubscribedFactions);
+
+            string subscribedFactionId = Plugin.State.Get<MagnumProgression>()
+                .GetDepartment<ProxyCorpDepartment>()?.ProxyFactionId;
+
+            //automatically include the proxy faction since the user cannot subscribe to it.
+            if(subscribedFactionId != null)
+            {
+                subscriptions.Add(subscribedFactionId);
+            }
+
 
             foreach (SpaceStationPanel panel in window._panels)
             {
