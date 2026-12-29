@@ -12,7 +12,7 @@
 	</PropertyGroup>
 
 	<Target Name="OutTest" AfterTargets="PostBuildEvent">
-		<Message Importance="high" Text="=================== dir: $(ProjectDir) $(ProjectDir)../SteamId.txt"/>
+		<Message Importance="high" Text="=================== dir: $(ProjectDir) $(ProjectDir)../SteamId.txt" />
 	</Target>
 	<PropertyGroup>
 		<GAME_NAME>Quasimorph</GAME_NAME>
@@ -32,6 +32,7 @@
 	</PropertyGroup>
 	<ItemGroup>
 		<PackageReference Include="Newtonsoft.json" Version="13.0.3" ExcludeAssets="runtime" />
+		<PackageReference Include="YamlDotNet" Version="18.1.2" />
 	</ItemGroup>
 
 	<ItemGroup>
