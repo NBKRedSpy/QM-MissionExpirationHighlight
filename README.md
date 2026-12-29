@@ -31,4 +31,4 @@ Thanks!
 Source code is available on GitHub https://github.com/NBKRedSpy/QM-MissionExpirationHighlight
 
 # Change Log                                                         
-https://github.com/NBKRedSpy/MissionExpirationHighlight/blob/main/CHANGELOG.md 
+https://github.com/NBKRedSpy/QM-MissionExpirationHighlight/blob/main/CHANGELOG.md 

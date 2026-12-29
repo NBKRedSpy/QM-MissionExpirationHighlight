@@ -36,29 +36,4 @@ Source code is available on GitHub https://github.com/NBKRedSpy/QM-MissionExpira
 
 [h1]Change Log[/h1]
 
-[h2]2.6.1[/h2]
-[list]
-[*]0.9.8 Compatibility
-[/list]
-
-[h2]2.5.1[/h2]
-[list]
-[*]Multi version compatibility.
-[/list]
-
-[h2]2.5.0[/h2]
-[list]
-[*]Compatible with the 0.8.6 opt in beta
-[/list]
-
-[h2]2.4.0[/h2]
-[list]
-[*]Moved config file directory.
-[/list]
-
-[h2]2.3.1[/h2]
-[list]
-[*]Fixed Null Reference exception with the new image object in some cases.
-[/list]
-
-Thanks to Discord user Verro for reporting.
+https://github.com/NBKRedSpy/QM-MissionExpirationHighlight/blob/main/CHANGELOG.md
