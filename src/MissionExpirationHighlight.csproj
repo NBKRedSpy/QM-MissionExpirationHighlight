@@ -31,7 +31,7 @@
 		</PackageReference>
 		<PackageReference Include="Microsoft.CSharp" Version="4.7.0" />
 		<PackageReference Include="System.Data.DataSetExtensions" Version="4.5.0" />
-		<PackageReference Include="yamldotnet" Version="15.3.0" />
+		<PackageReference Include="yamldotnet" Version="18.1.2" />
 	</ItemGroup>
 	<ItemGroup>
 		<ProjectReference Include="..\..\bootstrap\src\MissionExpirationHighlight_Bootstrap.csproj" />
